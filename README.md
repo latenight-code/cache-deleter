@@ -46,8 +46,7 @@ Easy to update and extend
 
 ---
 
-Quick Run
-Run this command in PowerShell:
+Quick Run this command in PowerShell:
 
 irm https://raw.githubusercontent.com/latenight-code/cache-deleter/main/cache-deleter.ps1 | iex
 
